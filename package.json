@@ -8,6 +8,7 @@
   "overrides": {
     "@hono/node-server": "2.1.6",
     "basic-ftp": "6.2.6",
-    "cross-spawn": "7.1.2"
+    "cross-spawn": "7.1.2",
+    "glob": "^15.0.14"
   }
 }
